@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="520" viewBox="0 0 880 520" role="img" aria-labelledby="title desc">
+  <title id="title">whoami — MrNewb</title>
+  <desc id="desc">MrNewb is a FiveM script developer. Scripts include VehicleKeys, Digital Pets, Prescriptions, Beekeeping, Custom Plates, Phone Tracker, Pawn, Name Changer, Plate Carriers, and Spooky Season. Shop: mrnewbscripts.tebex.io. Help: discord.gg/mrnewbscripts.</desc>
+
+  <defs>
+    <clipPath id="bodyClip">
+      <rect x="16" y="48" width="848" height="456" rx="4"/>
+    </clipPath>
+    <style>
+      .win { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+      .bar { fill: #a1a1aa; font-size: 12px; }
+      .host { fill: #fafafa; font-size: 15px; }
+      .path { fill: #a1a1aa; font-size: 15px; }
+      .dollar { fill: #fafafa; font-size: 15px; }
+      .cmd { fill: #fafafa; font-size: 15px; }
+      .key { fill: #d4d4d8; font-size: 15px; }
+      .eq { fill: #71717a; font-size: 15px; }
+      .str { fill: #fafafa; font-size: 15px; }
+      .brace { fill: #e4e4e7; font-size: 15px; }
+      .dim { fill: #71717a; font-size: 15px; }
+      .line { opacity: 0; animation: typeIn 0.35s ease-out forwards; }
+      .l0 { animation-delay: 0.15s; }
+      .l1 { animation-delay: 0.55s; }
+      .l2 { animation-delay: 0.95s; }
+      .l3 { animation-delay: 1.35s; }
+      .l4 { animation-delay: 1.75s; }
+      .l5 { animation-delay: 2.15s; }
+      .l6 { animation-delay: 2.55s; }
+      .l7 { animation-delay: 2.95s; }
+      .l8 { animation-delay: 3.35s; }
+      .l9 { animation-delay: 3.75s; }
+      .l10 { animation-delay: 4.15s; }
+      .l11 { animation-delay: 4.55s; }
+      .l12 { animation-delay: 4.95s; }
+      .cursor {
+        fill: #fafafa;
+        animation: blink 1s step-end infinite;
+        animation-delay: 5.3s;
+        opacity: 0;
+        animation-fill-mode: forwards;
+      }
+      @keyframes typeIn {
+        from { opacity: 0; transform: translateX(-4px); }
+        to { opacity: 1; transform: translateX(0); }
+      }
+      @keyframes blink {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .line { opacity: 1; animation: none; }
+        .cursor { opacity: 1; animation: none; }
+      }
+    </style>
+  </defs>
+
+  <rect x="8" y="8" width="864" height="504" rx="8" fill="#09090b" stroke="#27272a" stroke-width="1"/>
+  <rect x="8" y="8" width="864" height="36" rx="8" fill="#18181b"/>
+  <rect x="8" y="28" width="864" height="16" fill="#18181b"/>
+  <line x1="8" y1="44" x2="872" y2="44" stroke="#27272a" stroke-width="1"/>
+
+  <text class="win bar" x="24" y="30">mrnewb@fivem: ~</text>
+
+  <g fill="#a1a1aa" class="win">
+    <text x="790" y="30" font-size="14" text-anchor="middle">−</text>
+    <rect x="812" y="20" width="10" height="10" fill="none" stroke="#a1a1aa" stroke-width="1.5"/>
+    <text x="842" y="31" font-size="14" text-anchor="middle">×</text>
+  </g>
+
+  <g class="win" clip-path="url(#bodyClip)">
+    <g class="line l0">
+      <text x="28" y="76">
+        <tspan class="host">mrnewb@fivem</tspan>
+        <tspan class="dollar">:</tspan>
+        <tspan class="path">~</tspan>
+        <tspan class="dollar">$ </tspan>
+        <tspan class="cmd">whoami</tspan>
+      </text>
+    </g>
+
+    <g class="line l1">
+      <text x="28" y="108">
+        <tspan class="key">name</tspan>
+        <tspan class="eq">     = </tspan>
+        <tspan class="str">"MrNewb"</tspan>
+      </text>
+    </g>
+
+    <g class="line l2">
+      <text x="28" y="138">
+        <tspan class="key">role</tspan>
+        <tspan class="eq">     = </tspan>
+        <tspan class="str">"FiveM script developer"</tspan>
+      </text>
+    </g>
+
+    <g class="line l3">
+      <text x="28" y="168">
+        <tspan class="key">makes</tspan>
+        <tspan class="eq">    = </tspan>
+        <tspan class="str">"Installable FiveM scripts for roleplay cities"</tspan>
+      </text>
+    </g>
+
+    <g class="line l4">
+      <text x="28" y="198">
+        <tspan class="key">scripts</tspan>
+        <tspan class="eq">  = </tspan>
+        <tspan class="brace">{</tspan>
+      </text>
+    </g>
+    <g class="line l5">
+      <text x="48" y="228">
+        <tspan class="str">"VehicleKeys"</tspan><tspan class="dim">, </tspan>
+        <tspan class="str">"Digital Pets"</tspan><tspan class="dim">, </tspan>
+        <tspan class="str">"Prescriptions"</tspan><tspan class="dim">, </tspan>
+        <tspan class="str">"Beekeeping"</tspan><tspan class="dim">,</tspan>
+      </text>
+    </g>
+    <g class="line l6">
+      <text x="48" y="258">
+        <tspan class="str">"Custom Plates"</tspan><tspan class="dim">, </tspan>
+        <tspan class="str">"Phone Tracker"</tspan><tspan class="dim">, </tspan>
+        <tspan class="str">"Pawn"</tspan><tspan class="dim">, </tspan>
+        <tspan class="str">"Name Changer"</tspan><tspan class="dim">,</tspan>
+      </text>
+    </g>
+    <g class="line l7">
+      <text x="48" y="288">
+        <tspan class="str">"Plate Carriers"</tspan><tspan class="dim">, </tspan>
+        <tspan class="str">"Spooky Season"</tspan>
+      </text>
+    </g>
+    <g class="line l8">
+      <text x="28" y="318"><tspan class="brace">}</tspan></text>
+    </g>
+
+    <g class="line l9">
+      <text x="28" y="348">
+        <tspan class="key">shop</tspan>
+        <tspan class="eq">     = </tspan>
+        <tspan class="str">"mrnewbscripts.tebex.io"</tspan>
+      </text>
+    </g>
+
+    <g class="line l10">
+      <text x="28" y="378">
+        <tspan class="key">help</tspan>
+        <tspan class="eq">     = </tspan>
+        <tspan class="str">"discord.gg/mrnewbscripts"</tspan>
+      </text>
+    </g>
+
+    <g class="line l11">
+      <text x="28" y="418">
+        <tspan class="dim"># ESX · QBCore · Qbox · Kora — docs + Discord support included</tspan>
+      </text>
+    </g>
+
+    <g class="line l12">
+      <text x="28" y="458">
+        <tspan class="host">mrnewb@fivem</tspan>
+        <tspan class="dollar">:</tspan>
+        <tspan class="path">~</tspan>
+        <tspan class="dollar">$ </tspan>
+        <tspan class="cursor">█</tspan>
+      </text>
+    </g>
+  </g>
+</svg>
